@@ -1,1 +1,1 @@
-<img src="https://fbocian.pl/index.svg" alt="67" width="100%">
+<img src="https://fbocian.pl/67.svg" alt="67" width="100%">
